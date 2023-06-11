@@ -4,13 +4,13 @@ Caso um issue não tenha uma branch já criada, o padrão de nomeação é o seg
 
 **[tipo-da-branch]/[nome-da-modificação]**
 
-Exemplo:
+## Exemplos
 
-Uma nova funcionalidade que adiciona UI:
+**Uma nova funcionalidade que adiciona UI:**
 
-feature/nova-ui
+* _feature/nova-ui_
 
-Correção de bug:
+**Correção de bug:**
 
-bugfix/inimigo-invertido
+* _bugfix/inimigo-invertido_
 
